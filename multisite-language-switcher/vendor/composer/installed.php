@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'lloc/multisite-language-switcher',
-        'pretty_version' => '3.1.0',
-        'version' => '3.1.0.0',
-        'reference' => '6355367de360f379f858be7d1fe8ceb66f4d8bc4',
+        'pretty_version' => '3.1.1',
+        'version' => '3.1.1.0',
+        'reference' => '4198e64bdae107b09039bb27f613ee5fb11052e8',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -20,9 +20,9 @@
             'dev_requirement' => false,
         ),
         'lloc/multisite-language-switcher' => array(
-            'pretty_version' => '3.1.0',
-            'version' => '3.1.0.0',
-            'reference' => '6355367de360f379f858be7d1fe8ceb66f4d8bc4',
+            'pretty_version' => '3.1.1',
+            'version' => '3.1.1.0',
+            'reference' => '4198e64bdae107b09039bb27f613ee5fb11052e8',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

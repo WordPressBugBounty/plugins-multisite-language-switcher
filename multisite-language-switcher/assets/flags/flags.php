@@ -3,15 +3,17 @@
 /**
  * File is auto-generated
  * 
- * 135 translations-teams for WordPress found
+ * 137 translations-teams for WordPress found
  */
 // Unhandled language: am (Amharic)
 // Unhandled language: arg (Aragonese)
+// Unhandled language: bcc (Balochi Southern)
 // Unhandled language: dsb (Lower Sorbian)
 // Unhandled language: fo (Faroese)
 // Unhandled language: fy (Frisian)
 // Unhandled language: hsb (Upper Sorbian)
 // Unhandled language: kn (Kannada)
+// Unhandled language: kmr (Kurdish (Kurmanji))
 // Unhandled language: kir (Kyrgyz)
 // Unhandled language: pcm (Nigerian Pidgin)
 // Unhandled language: snd (Sindhi)
@@ -36,21 +38,21 @@ return [
     'cy' => 'wales.png',
     'da_DK' => 'dk.png',
     'de_AT' => 'at.png',
-    'de_CH' => 'ch.png',
-    'de_DE_formal' => 'de.png',
-    'de_DE' => 'de.png',
     'de_CH_informal' => 'ch.png',
+    'de_DE_formal' => 'de.png',
+    'de_CH' => 'ch.png',
+    'de_DE' => 'de.png',
     'dzo' => 'bt.png',
     'el' => 'gr.png',
-    'en_AU' => 'au.png',
+    'en_CA' => 'ca.png',
     'en_NZ' => 'nz.png',
     'en_ZA' => 'za.png',
-    'en_CA' => 'ca.png',
     'en_GB' => 'gb.png',
+    'en_AU' => 'au.png',
     'eo' => 'europeanunion.png',
     'es_AR' => 'ar.png',
     'es_MX' => 'mx.png',
-    'es_CL' => 'cl.png',
+    'es_CR' => 'cr.png',
     'es_PE' => 'pe.png',
     'es_VE' => 've.png',
     'es_EC' => 'ec.png',
@@ -60,7 +62,7 @@ return [
     'es_GT' => 'gt.png',
     'es_ES' => 'es.png',
     'es_CO' => 'co.png',
-    'es_CR' => 'cr.png',
+    'es_CL' => 'cl.png',
     'et' => 'ee.png',
     'eu' => 'es.png',
     'fa_IR' => 'ir.png',
@@ -101,18 +103,18 @@ return [
     'my_MM' => 'mm.png',
     'nb_NO' => 'no.png',
     'ne_NP' => 'np.png',
-    'nl_NL' => 'nl.png',
     'nl_NL_formal' => 'nl.png',
+    'nl_NL' => 'nl.png',
     'nl_BE' => 'be.png',
     'nn_NO' => 'no.png',
     'oci' => 'catalonia.png',
     'pa_IN' => 'in.png',
     'pl_PL' => 'pl.png',
     'ps' => 'af.png',
-    'pt_PT' => 'pt.png',
-    'pt_PT_ao90' => '90.png',
     'pt_BR' => 'br.png',
+    'pt_PT' => 'pt.png',
     'pt_AO' => 'ao.png',
+    'pt_PT_ao90' => '90.png',
     'ro_RO' => 'ro.png',
     'ru_RU' => 'ru.png',
     'sah' => 'ru.png',
@@ -138,8 +140,8 @@ return [
     'uz_UZ' => 'uz.png',
     'vi' => 'vn.png',
     'zh_CN' => 'cn.png',
-    'zh_TW' => 'tw.png',
     'zh_HK' => 'hk.png',
+    'zh_TW' => 'tw.png',
 ];
 
 /**

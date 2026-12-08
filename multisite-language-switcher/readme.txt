@@ -6,7 +6,7 @@ Tags: multilingual, multisite, language, switcher, localization
 Requires at least: 6.1
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 3.1.0
+Stable tag: 3.1.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -93,6 +93,11 @@ Please visit the [MSLS website](https://msls.co/) or use the [WordPress support 
 
 == Changelog ==
 
+= 3.1.1 =
+
+* Security: the post and term suggestions in the metabox only answer users who can edit posts on the blog they search, and they skip posts the user may not read. Before, any logged-in user could list the titles of drafts and private posts on every blog of the network.
+* Security: saving the translation links only changes posts and terms on other blogs that the user can edit. Before, an author could overwrite the translation links of any post in the network. Thanks to [kta1kri](https://github.com/kta1kri) for reporting both issues.
+
 = 3.1.0 =
 
 * New: the switcher keeps the page of a paginated request. A visitor on page 3 of an archive is sent to page 3 of the translated archive instead of the first page, for the pages of an archive as well as for a post which is split by `<!--nextpage-->`.
@@ -147,6 +152,12 @@ Please visit the [MSLS website](https://msls.co/) or use the [WordPress support 
 The full history is kept in the separate [Changelog](https://github.com/lloc/Multisite-Language-Switcher/blob/master/Changelog.md).
 
 == Upgrade Notice ==
+
+= 3.1.1 =
+
+Security release. Closes two authorization gaps in the translation metabox: any logged-in
+user could list draft and private post titles across the network, and authors could overwrite
+the translation links of posts they cannot edit. Update as soon as possible.
 
 = 3.1.0 =
 
